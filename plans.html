@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Plans | Tee Jay Movie Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TEE JAY <span>MOVIE CENTER</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#movies">Movies</a>
+            <a href="plans.html">Plans</a>
+            <a href="account.html">Account</a>
+        </nav>
+
+        <a href="account.html" class="login-btn">Sign In</a>
+    </header>
+
+    <section class="plans-section">
+        <p class="tagline">UNLIMITED ENTERTAINMENT</p>
+        <h1>Choose Your <span>Plan</span></h1>
+
+        <p class="plans-intro">
+            Get access to our movie collection with a subscription
+            that suits your budget.
+        </p>
+
+        <div class="plans-grid">
+
+            <div class="plan-card">
+                <h2>Monthly</h2>
+                <p class="plan-price">UGX 10,000</p>
+                <p>30 days of access</p>
+                <ul>
+                    <li>Access to all movies</li>
+                    <li>Watch online</li>
+                    <li>Regular catalogue updates</li>
+                </ul>
+                <button onclick="choosePlan('Monthly')">
+                    SELECT PLAN
+                </button>
+            </div>
+
+            <div class="plan-card featured-plan">
+                <div class="popular-label">POPULAR</div>
+                <h2>3 Months</h2>
+                <p class="plan-price">UGX 25,000</p>
+                <p>90 days of access</p>
+                <ul>
+                    <li>Access to all movies</li>
+                    <li>Watch online</li>
+                    <li>Regular catalogue updates</li>
+                </ul>
+                <button onclick="choosePlan('3 Months')">
+                    SELECT PLAN
+                </button>
+            </div>
+
+            <div class="plan-card">
+                <h2>Annual</h2>
+                <p class="plan-price">UGX 80,000</p>
+                <p>365 days of access</p>
+                <ul>
+                    <li>Access to all movies</li>
+                    <li>Watch online</li>
+                    <li>Regular catalogue updates</li>
+                </ul>
+                <button onclick="choosePlan('Annual')">
+                    SELECT PLAN
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Tee Jay Movie Center. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

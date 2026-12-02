@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Tee Jay Movie Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TEE JAY <span>MOVIE CENTER</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#movies">Movies</a>
+            <a href="plans.html">Plans</a>
+            <a href="account.html">Account</a>
+        </nav>
+    </header>
+
+    <section class="account-section">
+
+        <div class="account-box">
+            <p class="tagline">WELCOME TO TEE JAY</p>
+            <h1>Your <span>Account</span></h1>
+
+            <p id="selected-plan" class="selected-plan"></p>
+
+            <div class="account-tabs">
+                <button id="login-tab" class="active-tab"
+                    onclick="showForm('login')">Sign In</button>
+
+                <button id="register-tab"
+                    onclick="showForm('register')">Register</button>
+            </div>
+
+            <form id="login-form">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+
+                <button type="submit">SIGN IN</button>
+            </form>
+
+            <form id="register-form" style="display:none;">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="e.g. 07XXXXXXXX" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+
+                <button type="submit">CREATE ACCOUNT</button>
+            </form>
+
+            <p class="account-note">
+                Your entertainment journey starts here.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Tee Jay Movie Center. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
