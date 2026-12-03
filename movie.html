@@ -77,17 +77,52 @@
         </p>
     </div>
 
-    <div class="review-form">
-        <h3>Leave Your Review</h3>
+    
+<div class="review-form">
+    <h3>Leave Your Review</h3>
 
-        <p class="review-login-notice">
-            Please sign in to rate this movie or leave a comment.
-        </p>
+    <p class="review-login-notice">
+        Sign in to rate this movie and share your thoughts.
+    </p>
 
-        <a href="account.html" class="main-btn">
-            SIGN IN TO REVIEW
-        </a>
-    </div>
+    <form id="review-form">
+
+        <label>Your Rating</label>
+
+        <div class="star-rating">
+            <input type="radio" name="rating" id="star5" value="5">
+            <label for="star5">★</label>
+
+            <input type="radio" name="rating" id="star4" value="4">
+            <label for="star4">★</label>
+
+            <input type="radio" name="rating" id="star3" value="3">
+            <label for="star3">★</label>
+
+            <input type="radio" name="rating" id="star2" value="2">
+            <label for="star2">★</label>
+
+            <input type="radio" name="rating" id="star1" value="1">
+            <label for="star1">★</label>
+        </div>
+
+        <label for="review-comment">Your Comment</label>
+
+        <textarea
+            id="review-comment"
+            placeholder="Tell other viewers what you think about this movie..."
+            rows="5"
+            required>
+        </textarea>
+
+        <button type="submit" class="review-submit">
+            SUBMIT REVIEW
+        </button>
+
+    </form>
+
+</div>
+    
 
     </section>
     
