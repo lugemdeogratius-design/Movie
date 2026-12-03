@@ -531,3 +531,53 @@ footer {
     }
 }
 
+/* REVIEW INPUTS */
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    margin: 15px 0 25px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 35px;
+    color: #555;
+    cursor: pointer;
+    padding-right: 5px;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label,
+.star-rating input:checked ~ label {
+    color: #d6ad45;
+}
+
+.review-form textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0 20px;
+    background: #090909;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.review-submit {
+    background: #d6ad45;
+    color: #090909;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
